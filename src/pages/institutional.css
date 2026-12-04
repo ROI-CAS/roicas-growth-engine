@@ -310,8 +310,20 @@
 
 .ri-client-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.85rem;
+}
+
+.ri-client-grid > li {
+  grid-column: span 2;
+}
+
+.ri-client-grid > li:nth-last-child(2) {
+  grid-column: 2 / span 2;
+}
+
+.ri-client-grid > li:last-child {
+  grid-column: 4 / span 2;
 }
 
 .ri-client {
@@ -554,6 +566,12 @@ a.ri-client {
 
   .ri-client-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ri-client-grid > li,
+  .ri-client-grid > li:nth-last-child(2),
+  .ri-client-grid > li:last-child {
+    grid-column: auto;
   }
 
 }

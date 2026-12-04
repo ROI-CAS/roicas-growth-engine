@@ -4,7 +4,6 @@ import Header from "@/components/Header";
 import SeoHead from "@/components/SeoHead";
 import Footer from "@/components/Footer";
 import ParticlesBackground from "@/components/ui/ParticlesBackground";
-import logoFalcon from "@/assets/clients/falcon-cloud.png";
 import logoComponenteLegal from "@/assets/clients/componente-legal.png";
 import logoTorregroza from "@/assets/clients/torregroza-diazgranados.png";
 import logoEcosfera from "@/assets/clients/ecosfera.png";
@@ -13,7 +12,6 @@ import logoFindolor from "@/assets/clients/findolor.png";
 import "./institutional.css";
 
 const clients = [
-  { name: "Falcon Cloud", logo: logoFalcon, url: "https://www.falconcloud.co/", sector: "Gestión de personal" },
   { name: "Ecosfera", logo: logoEcosfera, url: "https://www.grupoecosfera.com/", sector: "Consultoría estratégica" },
   { name: "Componente Legal", logo: logoComponenteLegal, url: "https://www.componentelegal.com/", sector: "Tecnología legal" },
   { name: "Torregroza & Diazgranados", logo: logoTorregroza, sector: "Servicios jurídicos" },
