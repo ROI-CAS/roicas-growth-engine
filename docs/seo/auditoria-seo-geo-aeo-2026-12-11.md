@@ -1,7 +1,7 @@
 # Auditoría SEO, GEO y AEO — ROICAS
 
 **Fecha:** 11 de diciembre de 2026  
-**Alcance:** rastreo del sitio público `roicas.com` después de publicar los dos artículos y compilación local con los ajustes editoriales y técnicos de este commit. El rastreo público precede estos últimos ajustes.
+**Alcance:** rastreo OpenSEO del sitio público `roicas.com`, compilación local y comprobación directa del HTML de producción después del despliegue del commit `1a1fd11`.
 
 ## Resumen ejecutivo
 
@@ -36,7 +36,7 @@ El rastreo OpenSEO `fc527412-7d55-481b-88b5-36b865d609c4` recorrió 36 de 36 URL
 - **2 saltos de jerarquía de encabezados:** home y `/diagnostico-digital`; corregidos de H4 a H3 sin alterar estilos ni composición.
 - **1 página `noindex` dentro del sitemap:** `/politica-privacidad`; corregido en la generación local del sitemap.
 
-La auditoría OpenSEO no ejecutó Lighthouse. Los títulos y descripciones corregidos forman parte de este commit y requieren desplegarse y volver a rastrearse para confirmar la desaparición de esas observaciones.
+La auditoría OpenSEO no ejecutó Lighthouse. Un rastreo nuevo aún devolvió los títulos y descripciones anteriores, por lo que sus avisos parecen venir de una captura desactualizada. Se contrastó el HTML público de producción directamente: muestra los metadatos corregidos descritos abajo.
 
 ## Search Console y oportunidad orgánica
 
@@ -60,6 +60,22 @@ Google reserva la API de Indexing para páginas `JobPosting` y páginas de trans
 - Metadescripciones: se amplían las tres descripciones cortas de páginas legales y se recortan las dos descripciones largas de artículos.
 - Jerarquía: las tarjetas auxiliares de home y los encabezados del pie de la landing de diagnóstico usan H3 donde corresponde; se conservaron sus estilos.
 - Pendientes que requieren comprobación real: añadir enlaces internos a páginas huérfanas no se considera adecuado porque son landings de anuncios acordadas fuera de navegación; el LCP de laboratorio móvil permanece en 3,6 s. La oportunidad de redirecciones de Ubersuggest (estimada en 1,1 s en móvil) requiere inspeccionar la configuración del dominio/hosting antes de cambiarla.
+
+## Comprobación en producción
+
+Vercel muestra el commit `1a1fd11` como despliegue de producción `READY` con el alias `www.roicas.com`. El HTML público de las páginas comprobadas respondió 200 y mostró los nuevos valores:
+
+| Página | Título SEO | Caracteres | Descripción | Caracteres |
+|---|---|---:|---|---:|
+| Calendario de contenidos | Calendario de contenidos para redes sociales | 44 | Descripción del calendario | 149 |
+| Lead calificado | Qué es un lead calificado y cómo definir criterios | 50 | Descripción del artículo | 152 |
+| Automatización de WhatsApp | WhatsApp Business: automatización para ventas | 45 | Descripción del artículo | 138 |
+| GEO | Qué es GEO y cómo aparecer en respuestas de IA | 46 | Descripción del artículo | 127 |
+| Privacidad del diagnóstico | Privacidad del diagnóstico digital \| Roicas | 43 | Descripción actualizada | 122 |
+| Privacidad Web Express | Privacidad — Web Express \| Roicas | 33 | Descripción actualizada | 142 |
+| Términos Web Express | Términos — Web Express \| Roicas | 31 | Descripción actualizada | 139 |
+
+En el HTML de producción de home y `/diagnostico-digital`, la secuencia de encabezados ya no salta niveles hacia abajo. Esto verifica la corrección aunque OpenSEO aún reporte el resultado previo.
 
 ## Verificación local
 
