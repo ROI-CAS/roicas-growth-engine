@@ -135,7 +135,7 @@ export default function ProcessSection() {
         {/* Banner Inferior de Cierre */}
         <div className="rpt-bottom-cta">
           <div className="rpt-bottom-info">
-            <h4>¿Quieres estructurar tu proyecto con un alcance claro?</h4>
+            <h3>¿Quieres estructurar tu proyecto con un alcance claro?</h3>
             <p>Revisamos tus necesidades y te entregamos una propuesta personalizada sin costo.</p>
           </div>
           <div className="rpt-bottom-actions">

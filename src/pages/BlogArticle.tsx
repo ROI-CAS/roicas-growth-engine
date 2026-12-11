@@ -52,7 +52,7 @@ function Article({ post }: { post: ArticleData }) {
   return (
     <div className="roicas-editorial">
       <SeoHead
-        title={`${post.title} | Blog ROICAS`}
+        title={post.seoTitle || post.title}
         description={post.description}
         canonical={url}
         article={{ published: post.published, modified: post.modified, author: post.author }}

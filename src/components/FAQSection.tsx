@@ -50,10 +50,10 @@ export default function FAQSection() {
 
             {/* Tarjeta de Contacto Directo */}
             <div className="rfq-help-card">
-              <h4>
+              <h3>
                 <MessageCircle size={18} className="text-emerald-700" aria-hidden="true" />
                 ¿Tienes una duda puntual?
-              </h4>
+              </h3>
               <p>
                 Conversa directamente con nuestro equipo por WhatsApp o agenda una sesión de 20 minutos sin compromiso.
               </p>

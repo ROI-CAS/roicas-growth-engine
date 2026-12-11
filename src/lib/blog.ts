@@ -52,6 +52,7 @@ export const articleSchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   status: z.enum(["draft", "published"]),
   title: text,
+  seoTitle: z.string().max(60).optional(),
   description: text,
   category: text,
   author: text,

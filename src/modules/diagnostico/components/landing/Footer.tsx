@@ -16,9 +16,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-display text-sm font-bold uppercase tracking-wider text-ink">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-ink">
               Navegación
-            </h4>
+            </h3>
             <ul className="mt-4 space-y-2 text-sm text-ink-soft">
               {[
                 { label: "Servicios", id: "servicios" },
@@ -39,9 +39,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-display text-sm font-bold uppercase tracking-wider text-ink">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-ink">
               Contacto
-            </h4>
+            </h3>
             <a
               href={buildWhatsAppUrl("Hola Roicas, quiero información.")}
               target="_blank"

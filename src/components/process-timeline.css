@@ -276,7 +276,7 @@
   box-shadow: 0 12px 32px -8px rgba(35, 30, 42, 0.06);
 }
 
-.roicas-home .rpt-bottom-info h4 {
+.roicas-home .rpt-bottom-info h3 {
   font-family: inherit;
   font-size: clamp(18px, 1.8vw, 22px);
   font-weight: 700;
