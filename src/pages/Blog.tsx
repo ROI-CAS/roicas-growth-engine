@@ -76,7 +76,7 @@ export default function Blog() {
       "@type": "BlogPosting",
       headline: post.title,
       description: post.description,
-      image: getCoverImage(post),
+      image: new URL(getCoverImage(post), SITE_URL).href,
       url: `${SITE_URL}/blog/${post.slug}`,
       datePublished: post.published,
       dateModified: post.modified,

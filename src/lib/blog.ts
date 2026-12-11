@@ -58,6 +58,7 @@ export const articleSchema = z.object({
   authorRole: z.string().optional(),
   authorAvatar: z.string().optional(),
   coverImage: z.string().optional(),
+  coverImageAlt: text.optional(),
   published: z.string().date(),
   modified: z.string().date(),
   introduction: text,

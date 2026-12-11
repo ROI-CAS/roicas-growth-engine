@@ -1,0 +1,107 @@
+{
+  "slug": "calendario-de-contenidos-redes-sociales",
+  "status": "published",
+  "title": "Calendario de contenidos para redes sociales: guía práctica",
+  "description": "Aprende a crear un calendario de contenidos para redes sociales con objetivos, temas, formatos y una rutina de revisión que tu equipo pueda sostener.",
+  "category": "Contenido para redes sociales",
+  "author": "Equipo ROICAS",
+  "authorAvatar": "/favicon.png",
+  "coverImage": "/blog/calendario-contenidos-roicas.webp",
+  "published": "2026-12-11",
+  "modified": "2026-12-11",
+  "introduction": "Un calendario de contenidos para redes sociales organiza qué publicar, para quién, con qué propósito y quién lo prepara. Para armarlo, parte de las preguntas de tus clientes y de los objetivos de la empresa; después distribuye temas y formatos en una frecuencia que puedas mantener. El calendario sirve para coordinar el trabajo y revisar lo aprendido, no para publicar por llenar fechas.",
+  "sections": [
+    {
+      "heading": "¿Qué debe tener un calendario de contenidos para redes sociales?",
+      "paragraphs": [
+        "Cada pieza necesita una razón para existir y datos suficientes para que otra persona del equipo pueda prepararla. Una hoja compartida o el planificador de una plataforma puede funcionar: la herramienta es secundaria frente a la claridad del proceso.",
+        "Para cada publicación registra fecha tentativa, canal, público, tema, objetivo, formato, llamado a la acción, responsable y estado. Agrega el enlace a los materiales y una nota de resultado. No empieces con métricas que nadie revisa."
+      ],
+      "checklist": [
+        "Canal y audiencia.",
+        "Tema, objetivo y formato.",
+        "Responsable, fecha de entrega y aprobación.",
+        "Llamado a la acción y materiales."
+      ]
+    },
+    {
+      "heading": "¿Cómo crear un calendario de contenidos paso a paso?",
+      "paragraphs": [
+        "Empieza con información existente: preguntas de clientes, dudas de comentarios, servicios prioritarios y fechas propias del negocio. Elige dos o tres objetivos para el periodo; por ejemplo, explicar una solución, mostrar cómo se trabaja o invitar a una conversación.",
+        "Agrupa ideas en categorías editoriales útiles, no en etiquetas de moda. Una marca puede alternar orientación práctica, presentación de su oferta, proceso de trabajo y conversación con su comunidad. Comprueba que haya temas suficientes antes de asignar una frecuencia.",
+        "Asigna cada idea a un canal y formato apropiados. Una demostración puede ser un video; una explicación que requiere contexto quizá funcione mejor como carrusel o artículo. Adapta cada pieza a la red en lugar de copiar el mismo texto.",
+        "Deja tiempo para revisar datos, enlaces, permisos de imagen y ortografía. Si la pieza depende de una oferta o inventario, confirma esa información antes de programarla."
+      ],
+      "checklist": [
+        "Recopila preguntas reales de clientes y del equipo.",
+        "Define objetivos del periodo y de cada pieza.",
+        "Asigna canal, formato, responsable y fecha de revisión.",
+        "Programa solo después de validar datos y materiales."
+      ]
+    },
+    {
+      "heading": "¿Qué ejemplo de calendario semanal puedes adaptar?",
+      "paragraphs": [
+        "Un ejemplo sirve como punto de partida, no como fórmula universal. Una empresa que quiere explicar su oferta podría publicar una respuesta a una pregunta frecuente, una demostración del servicio, una historia del proceso y una pregunta para la comunidad. Si el equipo solo puede producir dos piezas, conserva las más relacionadas con el objetivo y distribúyelas en el tiempo.",
+        "No todos los formatos necesitan publicarse cada semana ni todas las redes requieren la misma frecuencia. Incluye el tiempo para idear, producir, aprobar, responder comentarios y actualizar materiales. Un plan pequeño que se cumple aporta más orden que uno ambicioso que deja de usarse."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Planea con capacidad real",
+        "text": "Calcula el tiempo de producción y aprobación antes de asignar fechas. Si una pieza no cabe en la semana, muévela o reduce el plan."
+      }
+    },
+    {
+      "heading": "¿Cómo organizar la producción y aprobación?",
+      "paragraphs": [
+        "Asigna responsables de propuesta, redacción o diseño, revisión y programación. Una persona puede cubrir varios roles, pero debe quedar claro quién toma la decisión final.",
+        "Usa estados sencillos como idea, en preparación, para revisar, aprobado y publicado. Anota bloqueos: falta una foto autorizada, se debe confirmar un precio o actualizar un enlace. Meta Business Suite permite planear y programar contenido para Facebook e Instagram; programar no reemplaza responder a las personas ni comprobar que la publicación siga vigente."
+      ],
+      "checklist": [
+        "Deja un responsable visible.",
+        "Define quién aprueba y cuándo.",
+        "Registra materiales pendientes.",
+        "Confirma enlaces y mensajes antes de programar."
+      ]
+    },
+    {
+      "heading": "¿Cómo saber si el calendario está funcionando?",
+      "paragraphs": [
+        "Vuelve al objetivo de cada publicación. Para una pieza informativa, revisa si la audiencia la guarda, comparte o hace preguntas; para una invitación, observa visitas al enlace o consultas atribuibles si tienes medición configurada. Una interacción aislada no demuestra que la publicación generó una venta.",
+        "Al cierre del periodo, conserva temas que facilitaron conversaciones útiles, modifica los que no respondieron como esperabas y anota qué probar después. Compara piezas del mismo canal y formato. El calendario debe cambiar con lo que aprende el equipo."
+      ],
+      "checklist": [
+        "Compara resultados con el objetivo de la pieza.",
+        "Separa interacción, clic y consulta comercial.",
+        "Anota una decisión para el siguiente periodo.",
+        "No atribuyas ventas sin evidencia del recorrido."
+      ]
+    }
+  ],
+  "roicasSolution": {
+    "title": "Ordenar la creación de contenido de tu marca",
+    "description": "ROICAS puede ayudarte a planear y producir contenido para redes conectado con los servicios, la audiencia y la capacidad de aprobación de tu empresa.",
+    "deliverables": [
+      {
+        "title": "Plan editorial",
+        "description": "Temas, objetivos, formatos y responsables organizados para el periodo acordado."
+      },
+      {
+        "title": "Piezas listas para revisión",
+        "description": "Contenido preparado para los canales definidos con una etapa de aprobación antes de programar."
+      }
+    ],
+    "ctaText": "Hablar sobre contenido para mi empresa"
+  },
+  "references": [
+    {
+      "title": "Meta Business Suite: planificar y programar contenido",
+      "url": "https://www.facebook.com/business/learn/lessons/introduction-meta-business-suite"
+    }
+  ],
+  "service": {
+    "label": "Conocer los servicios de ROICAS",
+    "href": "/contacto"
+  },
+  "coverImageAlt": "Tarjetas editoriales de contenido para redes sociales dispuestas junto a una cámara sobre una mesa de estudio."
+}

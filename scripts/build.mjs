@@ -10,7 +10,7 @@ const cleanTemplate = template
   .replace(/\s*<title>[\s\S]*?<\/title>/g, "")
   .replace(/\s*<meta\s+(?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/g, "");
 const routes = [...siteRoutes, "/blog", ...publishedArticles.map(post => `/blog/${post.slug}`)];
-const nonIndexedRoutes = ["/web-express/black-november"];
+const nonIndexedRoutes = ["/web-express/black-november", "/politica-privacidad"];
 for (const route of [...routes, ...nonIndexedRoutes, "/404"]) {
   const { html, head } = await render(route);
   if (!html.includes("<h1")) throw new Error(`Falta H1 en ${route}`);
@@ -21,7 +21,7 @@ for (const route of [...routes, ...nonIndexedRoutes, "/404"]) {
   await mkdir(dirname(destination), { recursive: true });
   await writeFile(destination, result);
 }
-const indexedRoutes = routes.filter(route => route !== "/blog" || publishedArticles.length);
+const indexedRoutes = routes.filter(route => (route !== "/blog" || publishedArticles.length) && !nonIndexedRoutes.includes(route));
 const urls = indexedRoutes.map(route => {
   const post = publishedArticles.find(post => `/blog/${post.slug}` === route);
   return `  <url><loc>${SITE_URL}${route === "/" ? "/" : route}</loc>${post ? `<lastmod>${post.modified}</lastmod>` : ""}</url>`;

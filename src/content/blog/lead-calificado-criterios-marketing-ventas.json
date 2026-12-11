@@ -1,0 +1,118 @@
+{
+  "slug": "lead-calificado-criterios-marketing-ventas",
+  "status": "published",
+  "title": "Qué es un lead calificado y cómo definir criterios",
+  "description": "Entiende qué es un lead calificado y acuerda criterios prácticos entre marketing y ventas para priorizar consultas sin depender de puntajes arbitrarios.",
+  "category": "Marketing y ventas",
+  "author": "Equipo ROICAS",
+  "authorAvatar": "/favicon.png",
+  "coverImage": "/blog/lead-calificado-roicas.webp",
+  "published": "2026-12-11",
+  "modified": "2026-12-11",
+  "introduction": "Un lead calificado es una persona o empresa que cumple criterios acordados de encaje y muestra una necesidad que justifica el siguiente paso comercial. La definición depende de lo que vende cada negocio: marketing y ventas deben acordar qué información confirma el encaje, qué señales indican interés y cuándo una consulta está lista para ser atendida por ventas.",
+  "sections": [
+    {
+      "heading": "¿Qué significa lead calificado?",
+      "paragraphs": [
+        "Un lead es un contacto que mostró interés o dejó sus datos para recibir información. Se considera calificado cuando lo disponible indica que puede encajar con la oferta y existe una razón concreta para avanzar. Descargar un recurso, dar clic en un anuncio o escribir por WhatsApp puede ser una señal de interés; no confirma por sí sola necesidad, capacidad de compra ni intención de contratar.",
+        "Algunas empresas distinguen MQL (lead calificado por marketing) y SQL (lead calificado por ventas). Son etapas internas, no una norma universal. Documenta qué condición hace cambiar de estado al contacto y quién la verifica."
+      ]
+    },
+    {
+      "heading": "¿Qué criterios ayudan a calificar un lead?",
+      "paragraphs": [
+        "Empieza por el encaje: tipo de empresa o persona atendida, ubicación u otras condiciones que importan para prestar el servicio. No agregues filtros que no cambien la posibilidad de atender bien al prospecto.",
+        "Después revisa necesidad y contexto: qué problema busca resolver, cuándo espera avanzar y quién participa en la decisión. Las respuestas pueden ser parciales al primer contacto; registra lo que sabes y lo que falta preguntar, sin asumirlo.",
+        "Confirma que exista una vía de contacto adecuada y que el negocio pueda responder. Identifica también consultas fuera de alcance para responderlas con claridad o derivarlas cuando haya una alternativa."
+      ],
+      "checklist": [
+        "Encaje con el segmento y la zona atendida.",
+        "Necesidad relacionada con una oferta vigente.",
+        "Plazo o prioridad expresados, si se conocen.",
+        "Siguiente paso acordado y responsable."
+      ]
+    },
+    {
+      "heading": "¿Cómo definir criterios entre ventas y marketing?",
+      "paragraphs": [
+        "Reúnan a quienes generan, reciben y atienden consultas. Revisen ejemplos reales sin exponer datos personales y clasifiquen cuáles avanzaron, cuáles no encajaban y cuáles quedaron sin respuesta. Busquen señales observables que expliquen la decisión.",
+        "Escriban una definición compartida en pocas líneas. Por ejemplo: “Pasa a ventas cuando la solicitud corresponde a un servicio vigente, está en una zona atendida y la persona acepta una conversación para revisar su caso”. Adapta el ejemplo al proceso real; no es regla universal.",
+        "Acuerden qué ocurre con casos incompletos: pregunta de aclaración, respuesta informativa o seguimiento posterior. Definan quién hace la tarea y en cuánto tiempo. Luego revisen una muestra para comprobar que dos asesores interpretarían los criterios de forma parecida."
+      ],
+      "checklist": [
+        "Definan criterios observables.",
+        "Especifiquen quién califica y acepta el traspaso.",
+        "Acuerden qué hacer con casos incompletos o fuera de perfil.",
+        "Resuelvan desacuerdos con ejemplos."
+      ]
+    },
+    {
+      "heading": "¿Se debe usar un puntaje para calificar leads?",
+      "paragraphs": [
+        "Un puntaje puede ayudar cuando existe suficiente información y se necesita ordenar muchos contactos, pero no es obligatorio. Una escala sin datos confiables solo automatiza supuestos. Separa encaje e interés: alguien puede interactuar mucho y no pertenecer al perfil atendido; otra persona puede tener una necesidad clara y apenas haber llegado.",
+        "Si el volumen lo justifica, prueba los criterios con oportunidades anteriores y revisa las señales que aparecen en las que avanzaron. Ajusta pesos y umbrales con el equipo. Las plataformas permiten puntuar atributos y eventos; esa opción no crea una definición universal de lead calificado."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "No conviertas una señal en certeza",
+        "text": "Una visita repetida o un clic puede indicar interés, pero no demuestra presupuesto, autoridad de compra ni intención. Usa las señales para decidir qué preguntar, no para inventar información."
+      }
+    },
+    {
+      "heading": "¿Qué información conviene registrar?",
+      "paragraphs": [
+        "Registra solo lo necesario para entender el caso y darle seguimiento: fuente, necesidad expresada, criterios confirmados, información pendiente, responsable y próxima acción. Cada campo debe tener una definición compartida.",
+        "Evita guardar datos sensibles o hacer preguntas innecesarias. Explica el propósito, limita el acceso y aplica la política de tratamiento de datos de la empresa. Las obligaciones dependen del tratamiento y de la relación con la persona; revisa la normativa y la política aplicable en lugar de asumir que un CRM resuelve el cumplimiento."
+      ],
+      "checklist": [
+        "Documenta la fuente con una convención clara.",
+        "Distingue información confirmada de la pendiente.",
+        "Asigna próxima acción y responsable.",
+        "Gestiona los datos según el propósito y la política aplicable."
+      ]
+    },
+    {
+      "heading": "¿Cómo medir si la definición mejora el proceso?",
+      "paragraphs": [
+        "Revisa cuántos contactos reciben respuesta, cuántos pasan a conversación y por qué se aceptan o descartan. Combina el reporte con casos concretos: una variación puede deberse al volumen, canal, oferta o tiempo de respuesta, no solo a la calidad de los leads.",
+        "Si ventas rechaza muchos contactos que marketing consideraba listos, identifica qué criterio se interpretó distinto y corrige la definición o captura de información. Si pocos pasan, comprueba que los requisitos no sean demasiado estrictos. Cambia una regla a la vez y conserva el motivo."
+      ],
+      "checklist": [
+        "Revisa aceptación y rechazo con motivos consistentes.",
+        "Comprueba tiempos de respuesta y casos sin responsable.",
+        "Contrasta canal y oferta antes de atribuir diferencias a calidad.",
+        "Actualiza criterios con marketing y ventas."
+      ]
+    }
+  ],
+  "roicasSolution": {
+    "title": "Conectar captación y seguimiento comercial",
+    "description": "ROICAS puede revisar cómo llegan las consultas, cómo se registran y qué reglas necesita el equipo para darles seguimiento con claridad.",
+    "deliverables": [
+      {
+        "title": "Criterios compartidos",
+        "description": "Definición de señales de encaje, datos pendientes y condiciones para transferir una consulta a ventas."
+      },
+      {
+        "title": "Flujo de seguimiento",
+        "description": "Asignación de responsables, estados y próximas acciones según las herramientas de la empresa."
+      }
+    ],
+    "ctaText": "Revisar mi flujo de leads"
+  },
+  "references": [
+    {
+      "title": "HubSpot: crear puntuaciones de leads",
+      "url": "https://knowledge.hubspot.com/scoring/build-lead-scores"
+    },
+    {
+      "title": "Salesforce: guía de implementación de ventas para pymes",
+      "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/smb_sales_impl_guide.pdf"
+    }
+  ],
+  "service": {
+    "label": "Conocer automatización con IA y CRM",
+    "href": "/servicios/automatizacion-ia"
+  },
+  "coverImageAlt": "Recorrido visual que separa consultas iniciales de leads que cumplen criterios para avanzar a una conversación comercial."
+}

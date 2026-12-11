@@ -65,7 +65,7 @@ function Article({ post }: { post: ArticleData }) {
             datePublished: post.published,
             dateModified: post.modified,
             mainEntityOfPage: url,
-            image: cover,
+            image: new URL(cover, SITE_URL).href,
             author: { "@type": "Organization", name: post.author, url: `${SITE_URL}/nosotros` },
             publisher: { "@type": "Organization", name: "ROICAS", logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-roicas-email.png` } },
           },
@@ -113,7 +113,7 @@ function Article({ post }: { post: ArticleData }) {
 
           <div className="section-container red-article-main">
             <div className="red-article-body">
-              <img className="mb-7 aspect-video w-full rounded-xl object-cover" src={cover} alt={post.title} decoding="async" />
+              <img className="mb-7 aspect-video w-full rounded-xl object-cover" src={cover} alt={post.coverImageAlt || post.title} decoding="async" />
               <p className="text-lg leading-relaxed md:text-xl">{post.introduction}</p>
 
               <nav className="red-toc" aria-labelledby="article-contents">
